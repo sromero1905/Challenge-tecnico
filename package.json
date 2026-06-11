@@ -1,0 +1,20 @@
+{
+  "name": "unique-id-generator",
+  "version": "1.0.0",
+  "description": "Snowflake-style distributed unique ID generator",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc --noEmit && node --import tsx --test test/*.test.ts",
+    "start": "node --import tsx src/server.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

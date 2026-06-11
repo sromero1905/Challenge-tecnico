@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc *)",
+      "Bash(npm install *)",
+      "Bash(echo \"---EXIT: $?---\")",
+      "Bash(npm test *)"
+    ]
+  }
+}
